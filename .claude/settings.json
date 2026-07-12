@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"console.log\\(Math.floor\\(100000 + Math.random\\(\\)*900000\\)\\)\")",
+      "Bash(pnpm exec *)",
+      "Bash(timeout 60 node test-v2.js)",
+      "Bash(ps -p 54827 -o pid,cmd)",
+      "Bash(kill -9 54797 54827 54808 54769 54852 54883)",
+      "Bash(pkill -9 -f \"next dev\")",
+      "Bash(kill -9 54839)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(pkill -9 -f \"tsx src/websocket\")",
+      "Bash(kill -9 56055 56012 55983)",
+      "Bash(kill -9 56043)",
+      "Bash(kill -9 56587)",
+      "Bash(sed -i \"s|for \\(const \\\\[name, page\\\\] of \\\\[\\\\['telao', telao\\\\], \\\\['controle', controle\\\\], \\\\['acompanhar', acompanhar\\\\]\\\\]\\) {\\\\n    page.on\\('pageerror', \\(err\\) => errors.push\\(\\\\`\\\\[\\\\${name}\\\\] pageerror: \\\\${err.message}\\\\`\\)\\);\\\\n  }|&|\" test-v2.js)",
+      "Bash(python3 -)",
+      "Bash(kill -9 57270 57286 56599)",
+      "Bash(timeout 60 node test-v3.js)",
+      "Bash(kill -9 57981 57957)",
+      "Bash(timeout 40 node shots.js)",
+      "Bash(awk '{print $2}')",
+      "Bash(xargs -r kill -9)",
+      "Bash(kill -9 58642)",
+      "Bash(timeout 60 node test-restore.js)",
+      "Bash(timeout 60 node test-rechamar.js)",
+      "Bash(which konsole 2>/dev/null *)",
+      "Read(//home/apcruz/**)",
+      "Bash(chmod +x /home/apcruz/projetos/panel-app/iniciar-painel.sh)",
+      "Bash(mkdir -p ~/Desktop)",
+      "Bash(cat)",
+      "Bash(chmod +x ~/Desktop/\"Painel Desbravadores.desktop\")",
+      "Bash(timeout 20 bash -c './iniciar-painel.sh & *)",
+      "Bash(nohup ./iniciar-painel.sh)",
+      "Bash(kill -9 69061 69084)",
+      "Bash(git config *)"
+    ]
+  }
+}
